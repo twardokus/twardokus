@@ -16,5 +16,6 @@ Here are some ideas to get you started:
 -->
 
 - 👨‍🎓 I'm a PhD Candidate in Electrical/Computer Engineering @ RIT
-- 🛜 I work on physically grounded digital twins and applied post-quantum cryptography in next-gen wireless systems
+- 🛜 My research focus is security in next-gen wireless systems
+- 👯 I also work on developing physically grounded digital twins for wireless networks
 - 📫 How to reach me: [geoff.twardokus@mail.rit.edu](mailto:geoff.twardokus@mail.rit.edu)
