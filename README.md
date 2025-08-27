@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <!--
-**twardokus/twardokus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+twardokus/twardokus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- 👨‍🎓 I'm a PhD Candidate in Electrical/Computer Engineering @ RIT
+- 🛜 I work on physically grounded digital twins and applied post-quantum cryptography in next-gen wireless systems
+- 📫 How to reach me: [geoff.twardokus@mail.rit.edu](mailto:geoff.twardokus@mail.rit.edu)
