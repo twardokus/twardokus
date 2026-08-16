@@ -15,7 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-- 👨‍🎓 I'm a PhD Candidate in Electrical/Computer Engineering @ RIT
-- 🛜 My research focus is security in next-gen wireless systems
-- 👯 I also work on developing physically grounded digital twins for wireless networks
-- 📫 How to reach me: [geoff.twardokus@mail.rit.edu](mailto:geoff.twardokus@mail.rit.edu)
+- 👨🏼‍🏫 I'm an Assistant Professor of Computing at Grand Valley State University (GVSU) in Grand Rapids, Michigan.
+- 🎓 Ph.D. in Electrical/Computer Engineering from Rochester Institute of Technology (RIT).
+- 🔒 ⚛️ 🛜 My research focus is security and quantum resistance in next-gen wireless and cyber-physical systems.
